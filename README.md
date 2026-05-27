@@ -9,14 +9,14 @@ https://agmontpetit.github.io/producthunt-yesterday-new-tab/
 ## Chrome New Tab Page
 
 Chrome only allows a custom New Tab page through an extension. This repo includes
-a tiny unpacked extension in `chrome-extension/`.
+a tiny unpacked extension.
 
 To install it:
 
 1. Open `chrome://extensions` in Chrome.
 2. Enable `Developer mode`.
 3. Click `Load unpacked`.
-4. Select `/Users/alex/code/producthunt-yesterday-new-tab/chrome-extension`.
+4. Select `/Users/alex/code/producthunt-yesterday-new-tab`.
 5. If Chrome asks whether to keep the new tab page change, choose to keep it.
 
 If the extension is already installed, open `chrome://extensions` and click the

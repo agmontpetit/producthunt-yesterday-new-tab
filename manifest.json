@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Product Hunt Yesterday New Tab",
+  "version": "1.0.1",
+  "description": "Redirects each new tab to yesterday's Product Hunt daily leaderboard.",
+  "icons": {
+    "16": "chrome-extension/icons/icon-16.png",
+    "32": "chrome-extension/icons/icon-32.png",
+    "48": "chrome-extension/icons/icon-48.png",
+    "128": "chrome-extension/icons/icon-128.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "chrome-extension/newtab.html"
+  }
+}

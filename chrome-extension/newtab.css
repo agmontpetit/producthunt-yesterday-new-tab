@@ -1,0 +1,61 @@
+:root {
+  color-scheme: light;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  align-items: center;
+  background:
+    radial-gradient(circle at 70% 24%, rgba(255, 209, 102, 0.3), transparent 26rem),
+    linear-gradient(135deg, #fff8f2 0%, #f7f9ff 48%, #eef2ff 100%);
+  color: #202338;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.shell {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+.icon {
+  height: 84px;
+  width: 84px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.status {
+  color: #62677d;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.fallback {
+  color: #d8465a;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fallback:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1f2442" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="128" height="128" rx="30" fill="#ff5a4f"/>
+  <circle cx="29" cy="18" r="47" fill="#ff9b45" opacity="0.5"/>
+  <circle cx="113" cy="119" r="58" fill="#262e5f" opacity="0.62"/>
+  <circle cx="96" cy="32" r="9" fill="#ffd166"/>
+  <path d="M22 94c22 15 57 15 84-8v22H22Z" fill="#161a33" opacity="0.16"/>
+
+  <g filter="url(#shadow)">
+    <rect x="31" y="31" width="66" height="70" rx="14" fill="#fff"/>
+    <path d="M31 46c0-8 6-15 14-15h38c8 0 14 7 14 15v8H31Z" fill="#22284a"/>
+    <rect x="45" y="23" width="9" height="19" rx="4.5" fill="#fff"/>
+    <rect x="74" y="23" width="9" height="19" rx="4.5" fill="#fff"/>
+  </g>
+
+  <path d="M78 76H52" stroke="#ff4d5f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M62 63 49 76l13 13" fill="none" stroke="#ff4d5f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="83" cy="87" r="5" fill="#22284a"/>
+</svg>
